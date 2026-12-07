@@ -4,21 +4,25 @@
 
 Código de partida para las dos partes de la práctica: el microscopio holográfico digital (Parte 1) y el filtrado espacial de la imagen de una cámara web (Parte 2). Se puede trabajar en **MATLAB** o en **Python**.
 
+**Carpetas:** elija la de MATLAB o la de Python; las dos hacen lo mismo.
+- `matlab/`: los programas de MATLAB (en `matlab/en/`, con los comentarios en inglés).
+- `python/`: los mismos programas en Python, como archivos `.py` y como cuadernos de Jupyter `.ipynb` (en `python/en/`, con los comentarios en inglés), y `requirements.txt` con las librerías.
+
 **Descargar:** botón verde «Code» → «Download ZIP» y descomprima la carpeta.
 
-## Opción 1: MATLAB
+## Opción 1: MATLAB (carpeta `matlab/`)
 
 | Archivo | Para qué |
 |---|---|
-| `prueba_camara.m` | Comprobar que la cámara funciona: la abre, toma una imagen y la libera. Es el código del guion. |
-| `starter_code_holography.m` | Código de partida de la Parte 1. A partir de aquí se escribe el resto. |
-| `en/camera_test.m` | `prueba_camara.m` con los comentarios en inglés. |
+| `matlab/prueba_camara.m` | Comprobar que la cámara funciona: la abre, toma una imagen y la libera. Es el código del guion. |
+| `matlab/starter_code_holography.m` | Código de partida de la Parte 1. A partir de aquí se escribe el resto. |
+| `matlab/en/camera_test.m` | `prueba_camara.m` con los comentarios en inglés. |
 
 Los fragmentos cortos de la Parte 2 (transformada de Fourier, coordenadas, máscaras y filtrado) están en el guion.
 
 **Necesita:** MATLAB con *Image Acquisition Toolbox*, *Image Processing Toolbox* y *Computer Vision Toolbox* (para `insertText`), y el paquete de soporte para cámaras genéricas (adaptador `winvideo`): *Home → Add-Ons → Get Hardware Support Packages*, buscar «OS Generic Video Interface». La cámara integrada suele ser la 1 y la USB la 2.
 
-## Opción 2: Python (sin MATLAB)
+## Opción 2: Python (carpeta `python/`, sin MATLAB)
 
 | Archivo | Para qué |
 |---|---|
@@ -47,21 +51,25 @@ Física Experimental III · Grado en Física · Universidad de Castilla-La Manch
 
 Starter code for the two parts of the experiment: the digital holographic microscope (Part 1) and the spatial filtering of a webcam image (Part 2). You can work in **MATLAB** or in **Python**.
 
+**Folders:** choose the MATLAB one or the Python one; both do the same.
+- `matlab/`: the MATLAB programs (in `matlab/en/`, with comments in English).
+- `python/`: the same programs in Python, as `.py` files and as Jupyter notebooks `.ipynb` (in `python/en/`, with comments in English), and `requirements.txt` with the libraries.
+
 **Download:** green “Code” button → “Download ZIP” and unzip the folder.
 
-## Option 1: MATLAB
+## Option 1: MATLAB (`matlab/` folder)
 
 | File | Purpose |
 |---|---|
-| `en/camera_test.m` | Check that the camera works: it opens it, takes an image and releases it. This is the code in the lab script. |
-| `starter_code_holography.m` | Starter code for Part 1 (comments in Spanish). The rest is written from here. |
-| `prueba_camara.m` | Spanish version of `en/camera_test.m`. |
+| `matlab/en/camera_test.m` | Check that the camera works: it opens it, takes an image and releases it. This is the code in the lab script. |
+| `matlab/starter_code_holography.m` | Starter code for Part 1 (comments in Spanish). The rest is written from here. |
+| `matlab/prueba_camara.m` | Spanish version of `matlab/en/camera_test.m`. |
 
 The short fragments of Part 2 (Fourier transform, coordinates, masks and filtering) are in the lab script.
 
 **Requires:** MATLAB with the *Image Acquisition Toolbox*, the *Image Processing Toolbox* and the *Computer Vision Toolbox* (for `insertText`), and the support package for generic cameras (`winvideo` adaptor): *Home → Add-Ons → Get Hardware Support Packages*, search for “OS Generic Video Interface”. The built-in camera is usually 1 and the USB one 2.
 
-## Option 2: Python (without MATLAB)
+## Option 2: Python (`python/` folder, without MATLAB)
 
 | File | Purpose |
 |---|---|
